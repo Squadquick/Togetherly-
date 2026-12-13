@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Movie Room ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main>
+    <h1>together. ♡</h1>
+    <p class="subtitle">your little movie night.</p>
+
+    <section class="welcome">
+      <h2>Movie room ♡</h2>
+      <p id="roomCode">Loading room...</p>
+
+      <div class="movie-screen" id="movieScreen">
+        <p>🎬</p>
+        <p>Your movie will appear here</p>
+      </div>
+
+      <div id="movieControls">
+        <input
+          type="text"
+          id="movieUrl"
+          placeholder="Paste a YouTube or MP4 link..."
+        >
+
+        <button id="loadMovie">Load movie ♡</button>
+
+        <div id="playerControls">
+          <button id="playButton">Play</button>
+          <button class="secondary" id="pauseButton">Pause</button>
+        </div>
+      </div>
+
+      <p id="status">Connecting to your room...</p>
+      <p>Watching together ♡</p>
+    </section>
+
+    <p class="footer">made for movie nights ♡</p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="room.js"></script>
+
+</body>
+</html>
